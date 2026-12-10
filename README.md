@@ -133,18 +133,39 @@ Recognition and disposal guidance are separate responsibilities. An object predi
 Testing and limitations
 The team tested hardware, camera capture, recognition and the integrated scanning workflow. Visually similar materials, lighting, occlusion and incomplete labels can affect recognition. Gemini verification does not guarantee correctness. No verified overall accuracy figure is available for the final prototype. The system handles one physical waste item per scan.
 
-Project team
-Amrit Singh 
-Parvez Alam 
-Talal Khan 
-Md Anwar Hossen 
-Chigozirim Oguedoihu
 
-Technical references
-Apple MobileCLIP source and model documentation
-Google Gemini API documentation
-Raspberry Pi camera software documentation
-Finnish waste sorting guidance — Kierratys.info
-Repository publication note
+---
 
-This README documents the final architecture and includes operational commands and an illustrative recognition example. The actual deployed source files, service definitions and dependency versions should be exported from the Raspberry Pi and reviewed for secrets before publication. No license is assumed for team-authored code; retain applicable third-party license notices.
+## Project Team
+
+**Savonia University of Applied Sciences — Final Project 2026**
+
+- Amrit Singh
+- Parvez Alam
+- Talal Khan
+- Md Anwar Hossen
+- Chigozirim Oguedoihu
+
+---
+
+## Technical References
+
+- [Apple MobileCLIP — Source Code and Model Documentation](https://github.com/apple/ml-mobileclip)
+- [Google Gemini API — Official Documentation](https://ai.google.dev/gemini-api/docs)
+- [Raspberry Pi — Camera Software Documentation](https://www.raspberrypi.com/documentation/computers/camera_software.html)
+- [Finnish Waste Sorting Guidance — Kierratys.info](https://www.kierratys.info/)
+
+---
+
+## Repository Publication Note
+
+This repository documents the final architecture, technical implementation, operational commands and an illustrative recognition example of the AI SmartBin project.
+
+The original deployed source files, service configurations and dependency versions should be exported from the Raspberry Pi and reviewed before publication.
+
+API keys, private credentials and sensitive configuration files must not be included in the public repository.
+
+No license is currently assumed for team-authored source code. Applicable third-party licenses and copyright notices must be retained.
+
+---
+
