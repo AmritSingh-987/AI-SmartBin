@@ -1,0 +1,9 @@
+# Unpinned reconstruction dependencies; exact production versions unknown.
+torch
+Pillow
+google-genai
+gpiozero
+lgpio
+# Install Picamera2 through the compatible Raspberry Pi OS packages.
+# Install MobileCLIP from Apple's official repository.
+Flask

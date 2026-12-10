@@ -1,0 +1,8 @@
+#!/bin/bash
+set -e
+cd "$(dirname "$0")"
+while true; do
+    read -r -p "ENTER to scan, q to quit: " answer || exit 0
+    [[ "$answer" == q ]] && exit 0
+    ./smartbin-scan || echo "Scan failed"
+done
