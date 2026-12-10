@@ -1,5 +1,9 @@
 
 
+
+
+
+
 # AI-SmartBin
 
 ### AI SmartBin — MobileCLIP-S0 + Gemini API
@@ -10,10 +14,14 @@ Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, 
 
 ---
 
-## Project Demonstration
+## 🎥 Project Demonstration
 
-The following video demonstrates the AI SmartBin prototype,
-including object recognition and waste classification.
+Watch our AI SmartBin prototype in action, demonstrating
+object recognition and intelligent waste classification.
+
+[▶ Watch the Demonstration Video](./VIDEO%20DEMONSTRATION.mp4)
+
+
 
 ## Project Overview
 
