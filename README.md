@@ -520,7 +520,7 @@ The following project flyer presents the scanning process, hardware specificatio
 
 ## Project Team
 
-**Savonia University of Applied Sciences — Final Project 2026**
+**Savonia University of Applied Sciences — IoT Project 1 2026**
 
 - Amrit Singh
 - Parvez Alam
