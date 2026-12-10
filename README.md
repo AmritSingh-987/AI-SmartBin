@@ -506,9 +506,11 @@ The AI SmartBin prototype was developed as a final project at Savonia University
 The following project flyer presents the scanning process, hardware specifications and waste recognition functionality.
 
 
+
 <p align="center">
-  <img src="./hardware-setup.jpeg" alt="Raspberry Pi 5 and dual IMX219 camera setup" width="850">
+  <img src="./smartbin-flyer.png" alt="AI SmartBin technical project flyer" width="650">
 </p>
+
 
 <p align="center">
   <em>AI SmartBin — Final Project Demonstration, 2026.</em>
