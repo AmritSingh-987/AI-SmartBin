@@ -10,6 +10,11 @@ Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, 
 
 ---
 
+## Project Demonstration
+
+The following video demonstrates the AI SmartBin prototype,
+including object recognition and waste classification.
+
 ## Project Overview
 
 AI SmartBin is a Raspberry Pi-based waste recognition and sorting guidance prototype. It combines dual-camera computer vision, local image-text recognition and conditional cloud-based verification to help users identify waste and select an appropriate disposal category in Finland.
