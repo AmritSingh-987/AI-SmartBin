@@ -14,13 +14,6 @@ Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, 
 
 ---
 
-## 🎥 Project Demonstration
-
-Watch our AI SmartBin prototype in action, demonstrating
-object recognition and intelligent waste classification.
-
-[▶ Watch the Demonstration Video](./VIDEO%20DEMONSTRATION.mp4)
-
 
 
 ## Project Overview
