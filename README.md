@@ -1,10 +1,10 @@
-# AI-SmartBin
+
 
 # AI-SmartBin
 
 ### AI SmartBin — MobileCLIP-S0 + Gemini API
 
-**Savonia University of Applied Sciences | Final Project | 2026**
+**Savonia University of Applied Sciences | IoT Project 1| 2026**
 
 Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, dual cameras, MobileCLIP-S0, Gemini API and Python.
 
@@ -555,5 +555,5 @@ No license is currently assumed for team-authored source code. Applicable third-
 <p align="center">
   <strong>AI SmartBin</strong><br>
   Savonia University of Applied Sciences<br>
-  Final Project | 2026
+  IoT Project 1| 2026
 </p>
