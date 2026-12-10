@@ -18,9 +18,11 @@ The system identifies individual waste items, recognises their materials when po
 
 ## Final Prototype
 
+
 <p align="center">
-  <img src="docs/project_photos/final-prototype.jpeg" alt="AI SmartBin final working prototype" width="850">
+  <img src="./final-prototype.jpeg" alt="AI SmartBin final working prototype" width="850">
 </p>
+
 
 <p align="center">
   <em>Final AI SmartBin prototype demonstrating object recognition and material identification using a dual-camera system.</em>
@@ -75,8 +77,9 @@ The system identifies individual waste items, recognises their materials when po
 
 ### Hardware Setup
 
+
 <p align="center">
-  <img src="docs/project_photos/hardware-setup.jpeg" alt="Raspberry Pi 5 and dual IMX219 camera setup" width="850">
+  <img src="./hardware-setup.jpeg" alt="Raspberry Pi 5 and dual IMX219 camera setup" width="850">
 </p>
 
 <p align="center">
@@ -502,8 +505,9 @@ The AI SmartBin prototype was developed as a final project at Savonia University
 
 The following project flyer presents the scanning process, hardware specifications and waste recognition functionality.
 
+
 <p align="center">
-  <img src="docs/project_photos/smartbin-flyer.png" alt="AI SmartBin technical project demonstration flyer" width="650">
+  <img src="./hardware-setup.jpeg" alt="Raspberry Pi 5 and dual IMX219 camera setup" width="850">
 </p>
 
 <p align="center">
