@@ -132,8 +132,10 @@ Waste classification
 Recognition and disposal guidance are separate responsibilities. An object prediction alone does not establish its material or correct disposal route. The application considers plastic packaging, metal, cardboard, glass, biowaste and mixed waste, with an additional unsorted category for unidentified objects. Deposit-return packaging, hazardous waste and other special items may require separate guidance. The prototype provides guidance rather than mechanical sorting.
 Testing and limitations
 The team tested hardware, camera capture, recognition and the integrated scanning workflow. Visually similar materials, lighting, occlusion and incomplete labels can affect recognition. Gemini verification does not guarantee correctness. No verified overall accuracy figure is available for the final prototype. The system handles one physical waste item per scan.
+
 Project team
 Parvez Alam · Talal Khan · Md Anwar Hossen · Amrit Singh · Chigozirim Oguedoihu
+
 Technical references
 Apple MobileCLIP source and model documentation
 Google Gemini API documentation
