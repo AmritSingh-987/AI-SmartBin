@@ -657,9 +657,6 @@ The following project flyer presents the scanning process, hardware specificatio
 
 We worked collaboratively across hardware, software, AI model training, 3D modelling, integration, testing and documentation.
 
-**Savonia University of Applied Sciences — IoT Project 1 2026**
-
-We worked collaboratively across hardware, software, AI model training, 3D modelling, integration, testing and documentation.
 
 ### AI, Software, Operating System and Camera Team — Amrit Singh and Md Anwar Hossen
 
