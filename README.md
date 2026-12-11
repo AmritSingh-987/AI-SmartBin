@@ -614,7 +614,16 @@ The following project flyer presents the scanning process, hardware specificatio
 
 ---
 
-## Project Team
+## Project Team and Roles:-
+### Team Members
+
+1. Amrit Singh
+2. Md Anwar Hossen
+3. Parvez Alam
+4. Talal Khan
+5. Chigozirim Oguedoihu
+
+We worked collaboratively across hardware, software, AI model training, 3D modelling, integration, testing and documentation.
 
 **Savonia University of Applied Sciences — IoT Project 1 2026**
 
