@@ -395,15 +395,12 @@ We do not have a verified overall accuracy percentage for the final MobileCLIP-S
 The current prototype provides identification and sorting guidance only. It does not rotate waste into bins, use a robotic arm or mechanically sort items.
 ---
 Future Development
-Our completed AI SmartBin identifies waste and provides sorting guidance. For future development, we plan to expand it into an automated waste-sorting system.
-1. Motorized Sorting Mechanism
-We plan to design and 3D-print a rotating mechanism powered by a motor. After identifying the waste category, the mechanism could direct the item into the correct bin without requiring the user to place it there manually.
-2. Robotic Arm Integration
-We would like to integrate a robotic arm that can pick up an item after scanning and place it in the correct waste bin based on the recognition result.
-3. Improved AI Recognition
-We plan to collect more training and testing images using our own two IMX219 cameras. We especially want to improve recognition of hard-plastic coffee cups, wrapped metal objects and items made from visually similar materials.
-4. Safety and Error Handling
-Before adding automated movement, we plan to develop safeguards for unknown objects, uncertain predictions and items that cannot be handled safely by the mechanism.
+Our completed project is a recognition-and-guidance prototype. In a future version, we would like to develop it into an automated physical sorting system:
+Motorized sorting mechanism: Design and 3D-print a rotating mechanism driven by a motor so that, after a reliable waste-category decision, the item can be directed toward the appropriate bin without the user manually placing it there.
+Robotic arm integration: Explore adding a robotic arm that picks up the scanned item and places it into the correct bin after recognition and classification are complete.
+Improved recognition and verification: Collect more images from our actual dual-camera setup, especially for hard-plastic cups, wrapped metal items and visually ambiguous materials, and evaluate the system on a labeled test set.
+Safety and error handling: Before enabling mechanical sorting, design safeguards for unknown items, uncertain classifications and items that the mechanism cannot safely handle.
+These are proposed future features, not functions implemented in our completed 2026 prototype.
 ---
 Project Demonstration
 We completed our AI SmartBin prototype for the final demonstration of IoT Project 1 at Savonia University of Applied Sciences in December 2026.
