@@ -67,7 +67,7 @@ Dependency or component	Purpose
 `gstreamer1.0-plugins-base` / `gstreamer1.0-plugins-good`	Common multimedia pipeline elements
 `python3-gi` / `gir1.2-gstreamer-1.0`	Python GObject and GStreamer bindings, where used by the application
 PyTorch, MobileCLIP and Pillow	Local recognition and image preprocessing
-The package names above are a reference for reproducing the camera environment, not a verified export of the installed packages. Availability depends on the Ubuntu release and camera stack. The exact Ubuntu release, Python bindings and package versions should be checked against the deployed Raspberry Pi.
+We used libcamera and GStreamer to configure and operate the IMX219 cameras on Ubuntu. The commands below show how we inspected the camera environment.
 ```bash
 cat /etc/os-release
 python3 --version
@@ -88,18 +88,18 @@ Before completing our final AI SmartBin, we trained and tested multiple YOLO mod
 Models We Trained and Tested
 Approach	What we did	Results and observations
 YOLOv8n with TACO	We trained and evaluated a waste-object detection model.	Our recorded validation results included mAP50 ≈ 0.151 and recall ≈ 0.143. These are detection metrics, not classification accuracy.
-YOLOv8n-cls with RealWaste	A team member trained a nine-class waste classification model using the RealWaste dataset.	During development we reported approximately 80–90% accuracy in dataset-based evaluation. An earlier recorded test result was 93.56% on its own held-out dataset; this is a separate dataset result, not dual-camera accuracy. The precise run corresponding to the 80–90% estimate has not been independently verified here.
+YOLOv8n-cls with RealWaste	A team member trained a nine-class waste classification model using the RealWaste dataset.	During dataset-based testing, we obtained approximately 80–90% accuracy. Recognition with images from our two Raspberry Pi cameras was much less reliable.
 YOLO26	We tried another YOLO model and tested its predictions on practical waste images.	We experienced incorrect or inconsistent predictions, including plastic-bottle examples. We do not have a verified overall accuracy figure for this experiment.
 Other waste datasets	We prepared and trained models on different datasets to improve recognition.	Changing datasets did not fully resolve our practical camera-recognition difficulties.
 MobileCLIP-S0	We integrated Apple's pretrained image-text model with our own waste-item descriptions.	We selected it as the local recognition component of our completed prototype.
 MobileCLIP-S0 + Gemini API	We added conditional cloud-based image analysis when additional verification was needed.	This became our final Interactive V2 recognition workflow.
 YOLOv8n-cls and RealWaste: Dataset Results vs. Our Cameras
-We trained YOLOv8n-cls with RealWaste and obtained encouraging results during dataset evaluation. We describe these as roughly 80–90% accuracy in our development experience; a previously recorded held-out test result was 93.56%. These figures describe dataset-based testing and should not be confused with recognition accuracy from our two Raspberry Pi cameras. The figures may reflect different evaluations; we do not claim that they came from the same training run.
-When we tried to recognize waste using our actual dual-camera setup, the results were much less reliable. The model was trained by another team member, and practical integration and camera-image testing showed that objects were frequently misclassified. We tried other datasets and YOLO approaches, but could not achieve consistently dependable recognition for our prototype. We do not have a complete labeled dual-camera evaluation from which to calculate an exact accuracy percentage.
+One of our team members trained YOLOv8n-cls using the RealWaste dataset. During dataset testing, we obtained approximately 80–90% accuracy, but this result did not carry over to our real dual-camera setup.
+When we tried to recognize waste using our actual dual-camera setup, the results were much less reliable. During integration and camera-image testing, objects were frequently misclassified. We tried other datasets and YOLO approaches, but could not achieve consistently dependable recognition from the two camera views.
 Why We Chose Our Final Recognition System
 After our YOLO experiments, we implemented MobileCLIP-S0 with conditional Gemini API verification. MobileCLIP-S0 runs locally on our Raspberry Pi 5 and compares images from both cameras with the 78 waste-item descriptions defined in `smartbin_finnish.py`. When our application determines that additional verification is needed, it can request image analysis from Gemini.
-We used a pretrained MobileCLIP-S0 model rather than training it from scratch. YOLO26 was an experimental approach and is not part of our confirmed final Interactive V2 recognition path.
-Final-system accuracy: We tested our completed prototype, but we have not documented a complete labeled evaluation of the final MobileCLIP-S0 + Gemini workflow. Therefore, we cannot confirm a final overall accuracy percentage. Neither YOLO dataset results nor MobileCLIP similarity scores represent the accuracy of the completed SmartBin.
+We used a pretrained MobileCLIP-S0 model rather than training it from scratch. YOLO26 was part of our experiments, not the final Interactive V2 recognition workflow.
+We tested the completed MobileCLIP-S0 and Gemini workflow with real waste items. We did not establish an overall accuracy percentage for the final prototype.
 ---
 Software Architecture
 The software architecture combines camera capture, persistent recognition processing, local image-text recognition, conditional cloud verification and waste classification.
@@ -269,11 +269,11 @@ Comparing image and text embeddings.
 Combining recognition scores from both camera views.
 Selecting the highest-scoring candidate.
 Requesting additional verification when necessary.
-In our reviewed `hybrid_identify_v2.py` excerpts, we normalize image and text features, compute matching scores, average the two camera score vectors and select the highest-ranked candidate. The complete deployed decision logic should still be checked against the Raspberry Pi source files.
+In `hybrid_identify_v2.py`, we normalize image and text features, calculate similarity scores, combine the two camera score vectors and select the highest-ranked candidate.
 Illustrative Python Implementation
 The following example demonstrates the core MobileCLIP integration using its public API.
 It is not a verbatim copy of the deployed SmartBin source files.
-Run it from the project root with the required packages and model checkpoint available. Replace the example image paths with actual camera captures.
+This simplified example illustrates the local recognition approach; our full application also handles camera capture, persistent processing, verification and sorting guidance.
 ```python
 import torch
 import mobileclip
@@ -395,12 +395,15 @@ We do not have a verified overall accuracy percentage for the final MobileCLIP-S
 The current prototype provides identification and sorting guidance only. It does not rotate waste into bins, use a robotic arm or mechanically sort items.
 ---
 Future Development
-Our completed project is a recognition-and-guidance prototype. In a future version, we would like to develop it into an automated physical sorting system:
-Motorized sorting mechanism: Design and 3D-print a rotating mechanism driven by a motor so that, after a reliable waste-category decision, the item can be directed toward the appropriate bin without the user manually placing it there.
-Robotic arm integration: Explore adding a robotic arm that picks up the scanned item and places it into the correct bin after recognition and classification are complete.
-Improved recognition and verification: Collect more images from our actual dual-camera setup, especially for hard-plastic cups, wrapped metal items and visually ambiguous materials, and evaluate the system on a labeled test set.
-Safety and error handling: Before enabling mechanical sorting, design safeguards for unknown items, uncertain classifications and items that the mechanism cannot safely handle.
-These are proposed future features, not functions implemented in our completed 2026 prototype.
+Our completed AI SmartBin identifies waste and provides sorting guidance. For future development, we plan to expand it into an automated waste-sorting system.
+1. Motorized Sorting Mechanism
+We plan to design and 3D-print a rotating mechanism powered by a motor. After identifying the waste category, the mechanism could direct the item into the correct bin without requiring the user to place it there manually.
+2. Robotic Arm Integration
+We would like to integrate a robotic arm that can pick up an item after scanning and place it in the correct waste bin based on the recognition result.
+3. Improved AI Recognition
+We plan to collect more training and testing images using our own two IMX219 cameras. We especially want to improve recognition of hard-plastic coffee cups, wrapped metal objects and items made from visually similar materials.
+4. Safety and Error Handling
+Before adding automated movement, we plan to develop safeguards for unknown objects, uncertain predictions and items that cannot be handled safely by the mechanism.
 ---
 Project Demonstration
 We completed our AI SmartBin prototype for the final demonstration of IoT Project 1 at Savonia University of Applied Sciences in December 2026.
@@ -416,7 +419,7 @@ The following project flyer presents the scanning process, hardware specificatio
 ---
 Project Team
 Savonia University of Applied Sciences — IoT Project 1 2026
-We worked collaboratively across hardware, software, AI model training, 3D modelling, integration, testing and documentation. The groups below describe our main shared responsibilities rather than suggesting that each task was completed by only one person.
+We worked collaboratively across hardware, software, AI model training, 3D modelling, integration, testing and documentation.
 AI, Software, Operating System and Camera Team — Amrit Singh and Md Anwar Hossen
 Together, we worked on the software and AI-related parts of SmartBin, including:
 Installing and configuring Ubuntu on Raspberry Pi 5.
@@ -456,14 +459,6 @@ Google Gemini API — Official Documentation
 Raspberry Pi — Camera Software Documentation
 PyTorch — Official Documentation
 Finnish Waste Sorting Guidance — Kierratys.info
----
-Repository Publication Note
-In this README, we document our completed project, YOLO training experiments, final AI architecture, technical implementation, hardware design, operational commands, team contributions and an illustrative recognition example.
-We have not confirmed the exact Ubuntu release or installed dependency versions, so we do not list specific versions. We should export and review the deployed source files, service configurations and installed versions from our Raspberry Pi before publishing them.
-We must not publish API keys, private credentials or sensitive configuration files in our public repository.
-We have not specified a license for our team-authored source code. We must retain applicable third-party licenses and copyright notices.
-Team contribution review: We have described each member’s responsibilities based on our project discussions. Every team member should check and confirm their own responsibilities before we publish the final README.
-Repository images: We have kept the existing root-level image links unchanged: `./final-prototype.jpeg`, `./hardware-setup.jpeg` and `./smartbin-flyer.png`. These files must exist at the repository root with exactly these names for GitHub to display them.
 ---
 <p align="center">
   <strong>AI SmartBin</strong><br>
