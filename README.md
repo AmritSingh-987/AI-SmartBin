@@ -11,9 +11,9 @@
   <tr>
     <td align="center">
       <a href="https://github.com/AmritSingh-987">
-        <img src="https://github.com/AmritSingh-987.png" width="60"><br>
-        <b>Amrit Singh</b>
-      </a>
+      <img src="https://github.com/AmritSingh-987.png" width="60"><br>
+      <b>Amrit Singh</b>
+    </a>
     </td>
     <td align="center">
       <a href="https://github.com/MDAnwarHossen">
