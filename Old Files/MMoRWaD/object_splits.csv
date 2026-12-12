@@ -1,0 +1,722 @@
+item_name,brand,split,primary_material,broad_category,n_samples
+4all cup holder,4all,train,Paperboard (PAP),Paper,2
+Sprite 0.5l,sprite,train,Polyethylene Terephthalate (PET),Plastic,14
+Sprite cap 0.5l,sprite,train,High Density Polyethylene (HDPE),Plastic,1
+a3 multiple papers,a3,train,Paper (PAP),Paper,1
+a3 paper,a3,train,Paper (PAP),Paper,1
+a3 paper sheet,a3,train,Paper (PAP),Paper,1
+ab batteries aaa 10pcs,ab,train,Paperboard (PAP),Paper,1
+ab wafer 33g,ab,train,Polypropylene (PP),Plastic,2
+acqua panna 1l,acqua,train,Polyethylene Terephthalate (PET),Plastic,14
+acqua panna cap 1l,acqua,train,High Density Polyethylene (HDPE),Plastic,1
+activel disinfectant 0.5l,activel,train,Polyethylene Terephthalate (PET),Plastic,11
+activia yogurt lid,activia,train,Aluminium (ALU),Metal,2
+aderma cleansing gel 0.025l,aderma,train,Polyethylene Terephthalate (PET),Plastic,6
+adidas box,adidas,val,Cardboard (PAP),Paper,6
+adidas shocks label,adidas,val,Paperboard (PAP),Paper,3
+agno 1.7% 1l,agno,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+agno 1l,agno,train,Paper/Cardboard + Plastic (C/PAP),Composite,7
+agrino basmati rise 1kg,agrino,train,Polypropylene (PP),Plastic,4
+aim family protection anticavity 0.075l,aim,test,Other Plastic (Other),Plastic,6
+aim nature elements 0.075l,aim,test,Paperboard (PAP),Paper,4
+aim sensitivity and gum 0.075l,aim,test,Paperboard (PAP),Paper,4
+aim toothbrush package,aim,test,Paperboard (PAP),Paper,2
+aim toothbrush package top,aim,test,Polyethylene Terephthalate (PET),Plastic,5
+aim toothbrush vertical 1pcs,aim,test,Polyethylene Terephthalate (PET),Plastic,4
+aim toothpaste 0.075l,aim,test,Other Plastic (Other),Plastic,6
+aim toothpaste family protection white 0.075l,aim,test,Paperboard (PAP),Paper,4
+aim white system box 75ml,aim,test,Paperboard (PAP),Paper,4
+aim white system charcoal 0.075l,aim,test,High Density Polyethylene (HDPE),Plastic,7
+air wick 0.25l,air,train,Steel (FE),Metal,1
+ajax ultra levander 1l,ajax,train,Polyethylene Terephthalate (PET),Plastic,6
+alea fermi paradox 0.5l,alea,train,Aluminium (ALU),Metal,2
+alfa beer sea salt 0.33l,alfa,val,Aluminium (ALU),Metal,2
+alfa beer sea salt 0.5l,alfa,val,Aluminium (ALU),Metal,2
+alfa deionized water 4l,alfa,val,High Density Polyethylene (HDPE),Plastic,12
+alfa lager bottle 0.5l,alfa,val,Green Glass (GL),Glass,7
+alfa non alcoholic lager 0.33l,alfa,val,Aluminium (ALU),Metal,3
+algofren 400mg 20pcs,algofren,train,Paperboard (PAP),Paper,4
+algofren 600mg,algofren,train,Paperboard (PAP),Paper,2
+allatini cookies with chocolate pieces 175g,allatini,val,Paperboard (PAP),Paper,4
+allatini filled cookies 251g,allatini,val,Polypropylene (PP),Plastic,2
+allatini goody butter 175g,allatini,val,Paperboard (PAP),Paper,4
+amita apple orange apricot 1l,amita,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+amita motion 0.33l,amita,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+amita motion 1l,amita,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,6
+amita orange juice 0.33l,amita,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+amita sour cherry 1l,amita,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+amstel radler lemon 0.33l,amstel,train,Aluminium (ALU),Metal,3
+apaixto mini chocolate waffles 260g,apaixto,train,Paperboard (PAP),Paper,4
+aqua water bottle 0.5l,aqua,train,Polyethylene Terephthalate (PET),Plastic,12
+aqua water bottle cap 0.5l,aqua,train,High Density Polyethylene (HDPE),Plastic,1
+arena water bottle 0.5l,arena,train,Polyethylene Terephthalate (PET),Plastic,14
+ariston goat ayran 1.5% 0.33l,ariston,train,Polyethylene Terephthalate (PET),Plastic,10
+ariston goat ayran 1.5% cap 0.33l,ariston,train,High Density Polyethylene (HDPE),Plastic,1
+arrena water bottle 1.5l,arrena,train,Polyethylene Terephthalate (PET),Plastic,12
+arrena water bottle cap 1.5l,arrena,train,High Density Polyethylene (HDPE),Plastic,1
+asahi 0.33l,asahi,val,Brown Glass (GL),Glass,3
+athleetic bottle box 4045,athleetic,train,Cardboard (PAP),Paper,4
+auriol watch box,auriol,test,Cardboard (PAP),Paper,6
+auriol watch box manual,auriol,test,Paper (PAP),Paper,2
+autan familly care 0.1l,autan,train,High Density Polyethylene (HDPE),Plastic,18
+avene eau thermale 0.05l,avene,train,Paperboard (PAP),Paper,3
+avra water bottle 1l,avra,train,Polyethylene Terephthalate (PET),Plastic,14
+avra water bottle cap 1l,avra,train,High Density Polyethylene (HDPE),Plastic,1
+axe dark temptation 0.4l,axe,train,High Density Polyethylene (HDPE),Plastic,12
+axe dark temptation cap 0.4l,axe,train,Polypropylene (PP),Plastic,1
+ayran bottle 0.5l,ayran,train,Polyethylene Terephthalate (PET),Plastic,6
+ayran bottle cap 0.5l,ayran,train,High Density Polyethylene (HDPE),Plastic,1
+babycare wipes chamomile 72pcs,babycare,train,Polypropylene (PP),Plastic,4
+balconi mixmax cacao 35g,balconi,train,Polypropylene (PP),Plastic,2
+banora action bars red fruits 141g,banora,train,Paperboard (PAP),Paper,4
+barbastathis round green beans 420g,barbastathis,train,Other Plastic (Other),Plastic,4
+barilla basilico 400g,barilla,train,Clear Glass (GL),Glass,6
+barilla spaghettoni n7 1kg,barilla,train,Paperboard (PAP),Paper,4
+baygon mats 60pcs,baygon,train,Paperboard (PAP),Paper,5
+beefeater london dry gin,beefeater,train,Clear Glass (GL),Glass,7
+berliner kindl 0.5l,berliner,train,Aluminium (ALU),Metal,2
+betadine 240ml,betadine,train,Paperboard (PAP),Paper,4
+big packing bag,big,train,Other Plastic (Other),Plastic,3
+bikens 0.7l,bikens,train,Clear Glass (GL),Glass,5
+biscuit holder,biscuit,train,Polyethylene Terephthalate (PET),Plastic,2
+bk refill ink bottle box,bk,train,Paperboard (PAP),Paper,4
+bolero banana strawberry 9g,bolero,train,Plastic + Aluminium (C/PE),Composite,3
+bonduelle champignons 390g,bonduelle,train,Steel (FE),Metal,3
+bonora pods espresso classico 52g,bonora,train,Paperboard (PAP),Paper,4
+brewdog black heart 0.44l,brewdog,train,Aluminium (ALU),Metal,2
+brewdog layer cake 0.44l,brewdog,train,Aluminium (ALU),Metal,2
+brewdog neon dream 0.33l,brewdog,train,Aluminium (ALU),Metal,2
+brewdog palm beach 0.44l,brewdog,train,Aluminium (ALU),Metal,2
+brewdog silk road 0.44l,brewdog,train,Aluminium (ALU),Metal,2
+brewdog tony's 0.44l,brewdog,train,Aluminium (ALU),Metal,2
+brewtiful naughty 0.44l,brewtiful,train,Aluminium (ALU),Metal,2
+brewtiful nice 0.44l,brewtiful,train,Aluminium (ALU),Metal,2
+bushmills 0.7l,bushmills,train,Clear Glass (GL),Glass,6
+busket strawberry plastic,busket,train,Polyethylene Terephthalate (PET),Plastic,5
+campingaz el greco 450g,campingaz,train,Steel (FE),Metal,2
+cardboard box,item:cardboard box,train,Cardboard (PAP),Paper,4
+cardboard piece,item:cardboard piece,train,Cardboard (PAP),Paper,3
+cellini espresso decaffeinato 250g,cellini,train,Steel (FE),Metal,5
+cellini espresso decaffeinato cap 250g,cellini,train,Polypropylene (PP),Plastic,1
+cheese pop goat 65g,cheese,train,Polyethylene Terephthalate (PET),Plastic,2
+chorio tomato juice 500g,chorio,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,2
+chorio tomato puree 500g,chorio,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,2
+christodoulou pomegranate blueberry raspberry 1l,christodoulou,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,6
+cien volume styling mousse 0.25l,cien,train,Aluminium (ALU),Metal,2
+cien volume styling mousse top 0.25l,cien,train,Polypropylene (PP),Plastic,1
+cloe unity lager 0.5l,cloe,train,Aluminium (ALU),Metal,2
+coca cola 0.33l,coca,train,Aluminium (ALU),Metal,2
+coca cola 1.5l,coca,train,Polyethylene Terephthalate (PET),Plastic,14
+coca cola cap 1.5l,coca,train,High Density Polyethylene (HDPE),Plastic,1
+coca cola zero 1.5l,coca,train,Polyethylene Terephthalate (PET),Plastic,12
+coca cola zero cap 1.5l,coca,train,High Density Polyethylene (HDPE),Plastic,1
+codiovan 12.5mg 14pcs,codiovan,train,Paperboard (PAP),Paper,4
+coffee filter papers n4 100pcs,item:coffee filter papers n4 100pcs,train,Paperboard (PAP),Paper,4
+coffee island capsules colombia 52g,coffee island,train,Paperboard (PAP),Paper,4
+coffee island pods affection 52g,coffee island,train,Paperboard (PAP),Paper,4
+coffee island pods peru 52g,coffee island,train,Paperboard (PAP),Paper,4
+coffee island pods serenity 52g,coffee island,train,Paperboard (PAP),Paper,4
+colgate 0.1l,colgate,test,Plastic + Aluminium (C/PE),Composite,7
+colgate family action 0.1l,colgate,test,Paperboard (PAP),Paper,4
+colgate maxwhite 0.075l,colgate,test,High Density Polyethylene (HDPE),Plastic,6
+como face mask 50pcs,como,train,Paperboard (PAP),Paper,4
+coral gas butane 190g,coral,train,Aluminium (ALU),Metal,2
+corega 36pcs,corega,train,Paperboard (PAP),Paper,2
+corona extra 0.33l,corona,train,Clear Glass (GL),Glass,2
+cosmos lac a/c cleaner 0.4l,cosmos,train,Steel (FE),Metal,2
+danone activia corn flakes 188g,danone,test,Polypropylene (PP),Plastic,6
+danone activia corn flakes cap 188g,danone,test,Polystyrene (PS),Plastic,2
+deka dry nuts 170g,deka,train,Polypropylene (PP),Plastic,3
+deka nuts 250g,deka,train,Polypropylene (PP),Plastic,3
+deka nuts 320g,deka,train,Polypropylene (PP),Plastic,5
+deli bbq sauce 300g,deli,train,Clear Glass (GL),Glass,6
+delta oat milk with cocoa and berries 1l,delta,test,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,6
+dentyne ice 12pcs,dentyne,train,Paperboard (PAP),Paper,2
+dentyne ice tray 12pcs,dentyne,train,Plastic + Aluminium (C/PE),Composite,2
+dettol antibacterial spray 0.4l,dettol,train,Steel (FE),Metal,6
+dettol antibacterial spray top 0.4l,dettol,train,Polypropylene (PP),Plastic,2
+dios water bottle 0.5l,dios,train,Polyethylene Terephthalate (PET),Plastic,14
+dios water bottle 1.5l,dios,train,Polyethylene Terephthalate (PET),Plastic,14
+dios water bottle cap 0.5l,dios,train,High Density Polyethylene (HDPE),Plastic,1
+dios water bottle cap 1.5l,dios,train,High Density Polyethylene (HDPE),Plastic,1
+dove awakening ritual body lotion 0.25l,dove,train,High Density Polyethylene (HDPE),Plastic,16
+dove awakening ritual body lotion cap 0.25l,dove,train,Polypropylene (PP),Plastic,2
+dove body love silky 0.3l,dove,train,Polypropylene (PP),Plastic,4
+dreher bak 0.5l,dreher,train,Aluminium (ALU),Metal,3
+drolio 1.5l,drolio,train,High Density Polyethylene (HDPE),Plastic,12
+drolio chlorine 2l,drolio,train,High Density Polyethylene (HDPE),Plastic,7
+drosia water bottle 1.5l,drosia,train,Polyethylene Terephthalate (PET),Plastic,12
+drosia water bottle cap 1.5l,drosia,train,High Density Polyethylene (HDPE),Plastic,1
+dubliner irish whiskey 0.7l,dubliner,val,Clear Glass (GL),Glass,3
+duck gel flowers 0.75l,duck,train,High Density Polyethylene (HDPE),Plastic,12
+duck gel marine 0.75l,duck,train,High Density Polyethylene (HDPE),Plastic,12
+duck gel pine 0.75l,duck,train,High Density Polyethylene (HDPE),Plastic,12
+ducray melascreen 0.003l,ducray,train,Other Plastic (Other),Plastic,3
+duphaston 10mg,duphaston,train,Paperboard (PAP),Paper,2
+ektos ton tihon flyer,ektos,train,Paper (PAP),Paper,4
+eliquis apixaban 5mg 60pcs,eliquis,train,Paperboard (PAP),Paper,4
+elite rusks 500g,elite,train,Paperboard (PAP),Paper,2
+elladent daily mouthwash 0.5l,elladent,train,Polyethylene Terephthalate (PET),Plastic,6
+elviart pitas with corn flour 8pcs,elviart,train,Other Plastic (Other),Plastic,5
+endless ultra 2l,endless,train,Polyethylene Terephthalate (PET),Plastic,5
+endless ultra cap 2l,endless,train,Polypropylene (PP),Plastic,1
+epperaa flyer,epperaa,train,Paper (PAP),Paper,10
+epsa bottle orangeade 0.33l,epsa,train,Polyethylene Terephthalate (PET),Plastic,12
+epsa bottle orangeade cap 0.33l,epsa,train,High Density Polyethylene (HDPE),Plastic,1
+erdinger weiss 0.5l,erdinger,train,Brown Glass (GL),Glass,2
+essex touch 2.25l,essex,train,High Density Polyethylene (HDPE),Plastic,6
+essex touch cap 2.25l,essex,train,Polypropylene (PP),Plastic,1
+eti crax sticks 40g,eti,train,Polypropylene (PP),Plastic,2
+eva belle guide,eva,val,Paper (PAP),Paper,2
+eva eye cream 0.015l,eva,val,Paperboard (PAP),Paper,2
+expanded polystyrene piece,expanded,train,Polystyrene (PS),Plastic,2
+expanded polystyrene stand cover,expanded,train,Polystyrene (PS),Plastic,2
+eza lager 0.33l,eza,train,Aluminium (ALU),Metal,3
+fa oriental 0.75l,fa,train,High Density Polyethylene (HDPE),Plastic,10
+face mask blue 50pcs,item:face mask blue 50pcs,train,Paperboard (PAP),Paper,4
+famex mask 1pcs,famex,train,High Density Polyethylene (HDPE),Plastic,2
+fanta orangeade 1.5l,fanta,train,Polyethylene Terephthalate (PET),Plastic,19
+fanta orangeade blue cap 1.5l,fanta,train,High Density Polyethylene (HDPE),Plastic,1
+fedon pretzel breadsticks 200g,fedon,train,Paperboard (PAP),Paper,2
+fever-tree tonic water 0.2l,fever-tree,train,Clear Glass (GL),Glass,4
+fini beans 90g,fini,train,Polypropylene (PP),Plastic,4
+fini candy 90g,fini,train,Polypropylene (PP),Plastic,4
+fini peach rings 90g,fini,train,Polypropylene (PP),Plastic,3
+fini sour pencils 90g,fini,train,Polypropylene (PP),Plastic,2
+fini strips sour 90g,fini,train,Polypropylene (PP),Plastic,2
+finish powerball 85pcs,finish,train,Other Plastic (Other),Plastic,4
+fino food bags 1l 50pcs,fino,train,Polypropylene (PP),Plastic,2
+fitness cocoa bar 20g,fitness,train,Plastic + Aluminium (C/PE),Composite,3
+fix anef 0.33l,fix,test,Aluminium (ALU),Metal,3
+fix beer 0.33l,fix,test,Aluminium (ALU),Metal,3
+fix non-alcohol beer 6pcs,fix,test,Low Density Polyethylene (LDPE),Plastic,2
+flokos mackerel fillet 150g,flokos,train,Aluminium (ALU),Metal,4
+flokos mackerel fillet lid 150g,flokos,train,Aluminium (ALU),Metal,2
+floralys 3-ply toilet paper 16pcs,floralys,train,Low Density Polyethylene (LDPE),Plastic,4
+florinas carbonated water 1l,florinas,train,Clear Glass (GL),Glass,11
+forever aloe body lotion 0.236l,forever,val,Other Plastic (Other),Plastic,7
+forever aloe body lotion cap 0.236l,forever,val,Polypropylene (PP),Plastic,2
+forever aloe moisturizing lotion 0.118l,forever,val,Other Plastic (Other),Plastic,7
+forever aloe moisturizing lotion cap 0.118l,forever,val,Polypropylene (PP),Plastic,2
+freeway lemonade 0.33l,freeway,train,Aluminium (ALU),Metal,2
+frezyderm moisturizing 24h 0.05l,frezyderm,train,Paperboard (PAP),Paper,4
+frezyderm sun screen color velvet 0.05l,frezyderm,train,Paperboard (PAP),Paper,4
+frulite boost 0.5l,frulite,val,Polyethylene Terephthalate (PET),Plastic,9
+frulite tangerine sanguini 0.33,frulite,val,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+fuzetea black lemon 0.5l,fuzetea,train,Polyethylene Terephthalate (PET),Plastic,13
+fuzetea black lemon cap 0.5l,fuzetea,train,High Density Polyethylene (HDPE),Plastic,1
+fuzetea black peach 0.5l,fuzetea,train,Polyethylene Terephthalate (PET),Plastic,13
+fuzetea black peach cap 0.5l,fuzetea,train,High Density Polyethylene (HDPE),Plastic,1
+gama chamomile handkercheifs 10pcs,gama,train,Low Density Polyethylene (LDPE),Plastic,2
+garden beans 280g,garden,train,Steel (FE),Metal,5
+garden chickpeas 280g,garden,train,Steel (FE),Metal,5
+generic container 1l,item:generic container 1l,train,Polyethylene Terephthalate (PET),Plastic,3
+generic masoutis bottle 0.5l,item:generic masoutis bottle 0.5l,train,Polyethylene Terephthalate (PET),Plastic,12
+generic masoutis bottle cap 0.5l,item:generic masoutis bottle cap 0.5l,train,High Density Polyethylene (HDPE),Plastic,1
+generic nut container 30g,item:generic nut container 30g,train,Polypropylene (PP),Plastic,2
+gerovasiliou red wine 0.75l,gerovasiliou,train,Brown Glass (GL),Glass,5
+giotis pomegranate jelly 200g,giotis,train,Paperboard (PAP),Paper,4
+glean grill cleaner 0.75l,glean,train,High Density Polyethylene (HDPE),Plastic,6
+glikanthi pasteli 70g,glikanthi,train,Polypropylene (PP),Plastic,2
+granola plastic bag 450g,granola,train,High Density Polyethylene (HDPE),Plastic,1
+green cola can 0.33l,green cola,train,Aluminium (ALU),Metal,3
+green lemonade 0.33l,green lemonade,val,Aluminium (ALU),Metal,2
+green lemonade 1.5l,green lemonade,val,Polyethylene Terephthalate (PET),Plastic,12
+green lemonade cap 1.5l,green lemonade,val,High Density Polyethylene (HDPE),Plastic,1
+guinness draught stout 0.5l,guinness,train,Aluminium (ALU),Metal,2
+haribo berries 100g,haribo,train,Polypropylene (PP),Plastic,2
+haribo fries 100g,haribo,train,Polypropylene (PP),Plastic,2
+haribo happy cherries 100g,haribo,train,Polypropylene (PP),Plastic,2
+haribo happy cola 100g,haribo,train,Polypropylene (PP),Plastic,2
+haribo starmix 100g,haribo,train,Polypropylene (PP),Plastic,2
+haribo worms 100g,haribo,train,Polypropylene (PP),Plastic,2
+harpic pine 0.75l,harpic,train,High Density Polyethylene (HDPE),Plastic,12
+hell strawberry 0.33l,hell,train,Aluminium (ALU),Metal,3
+hell strong apple 0.33l,hell,train,Aluminium (ALU),Metal,3
+hello! roasted and salted sunflower seeds 130g,hello!,train,Polyethylene Terephthalate (PET),Plastic,5
+hello! roasted and salted sunflower seeds top 130g,hello!,train,Polyethylene Terephthalate (PET),Plastic,2
+hotel docia shampoo 0.03l,hotel,train,Polyethylene Terephthalate (PET),Plastic,8
+ikea ladda aa 4pcs,ikea,train,Paperboard (PAP),Paper,2
+ioli water bottle 0.5l,ioli,train,Polyethylene Terephthalate (PET),Plastic,14
+ioli water bottle cap 0.5l,ioli,train,High Density Polyethylene (HDPE),Plastic,1
+ion chocofreta 38g,ion,test,Polypropylene (PP),Plastic,3
+ion cocoa 125g,ion,test,Paperboard (PAP),Paper,4
+ion milk chocolate 100g,ion,test,Polypropylene (PP),Plastic,3
+ion milk chocolate with hazelnuts 100g,ion,test,Polypropylene (PP),Plastic,3
+ivi lemonade 0.33l,ivi,test,Aluminium (ALU),Metal,2
+ivi lemonade 0.5l,ivi,test,Polyethylene Terephthalate (PET),Plastic,12
+ivi lemonade 1.5l,ivi,test,Polyethylene Terephthalate (PET),Plastic,12
+ivi lemonade cap 0.5l,ivi,test,High Density Polyethylene (HDPE),Plastic,1
+ivi orangeade 0.5l,ivi,test,Polyethylene Terephthalate (PET),Plastic,14
+ivi orangeade cap 0.5l,ivi,test,High Density Polyethylene (HDPE),Plastic,1
+ivi soda water 0.33l,ivi,test,Aluminium (ALU),Metal,3
+jacobs flavors hazelnuts 250g,jacobs,train,Paperboard (PAP),Paper,5
+jameson 0.7l,jameson,test,Green Glass (GL),Glass,4
+jelen svetlo livo 0.5l,jelen,train,Aluminium (ALU),Metal,2
+johnsons vita-rich body wash yogurt honey 0.75l,johnsons,train,High Density Polyethylene (HDPE),Plastic,12
+johnsons vita-rich body wash yogurt honey cap 0.75l,johnsons,train,Polypropylene (PP),Plastic,2
+jumbo chips oregano 280g,jumbo,train,Polypropylene (PP),Plastic,4
+jumbo country chips cheeses 150g,jumbo,train,Polypropylene (PP),Plastic,4
+jumbo country chips salt 150g,jumbo,train,Polypropylene (PP),Plastic,4
+jumbo cuba honakia 100g,jumbo,train,Polypropylene (PP),Plastic,4
+katselis sandwich bread 6pcs,katselis,train,Low Density Polyethylene (LDPE),Plastic,2
+kiko glamour multi finish 2.5g,kiko,train,Paperboard (PAP),Paper,2
+kitchen paper roll,item:kitchen paper roll,train,Cardboard (PAP),Paper,2
+klinex ultra blue 1.25l,klinex,train,High Density Polyethylene (HDPE),Plastic,12
+klinex ultra lemon 1.25l,klinex,train,High Density Polyethylene (HDPE),Plastic,6
+kope greek tomato pure 400g,kope,train,Steel (FE),Metal,4
+kostilatas water bottle 0.5l,kostilatas,train,Polyethylene Terephthalate (PET),Plastic,14
+kostilatas water bottle cap 0.5l,kostilatas,train,High Density Polyethylene (HDPE),Plastic,1
+koukaki milk 1l,koukaki,train,Polyethylene Terephthalate (PET),Plastic,5
+koukaki milk cap 1l,koukaki,train,High Density Polyethylene (HDPE),Plastic,1
+krampus winter ale 0.33l,krampus,test,Brown Glass (GL),Glass,3
+krasopateras retsina 1.5l,krasopateras,train,Polyethylene Terephthalate (PET),Plastic,7
+krasopateras retsina cap 1.5l,krasopateras,train,High Density Polyethylene (HDPE),Plastic,1
+krikri master ion ice cream 95g,krikri,train,Polypropylene (PP),Plastic,4
+krikri master red velvet and blueberries 78g,krikri,train,Polypropylene (PP),Plastic,2
+kritikos dry wine,kritikos,train,Clear Glass (GL),Glass,2
+kubeti chicken 35g,kubeti,train,Polypropylene (PP),Plastic,4
+kyknos tomato paste 410g,kyknos,train,Steel (FE),Metal,5
+kyknos tomato paste cap 410g,kyknos,train,Polypropylene (PP),Plastic,1
+l'oreal elvive full resist aminexil 0.7l,l'oreal,train,Polyethylene Terephthalate (PET),Plastic,12
+l'oreal elvive full resist aminexil cap 0.7l,l'oreal,train,Polypropylene (PP),Plastic,2
+la petit marsaillias cotton 0.65l,la,train,Polyethylene Terephthalate (PET),Plastic,7
+la petit marsaillias cotton cap 0.65l,la,train,Polypropylene (PP),Plastic,1
+lacta cookies merenda 156g,lacta,train,Polypropylene (PP),Plastic,5
+lacta icecream 65g,lacta,train,Polypropylene (PP),Plastic,2
+lasix 40mg 12pcs,lasix,train,Paperboard (PAP),Paper,3
+lays maxx bacon 160g,lays,train,Polypropylene (PP),Plastic,4
+lays maxx salt and vinegar 160g,lays,train,Polypropylene (PP),Plastic,5
+lays whole chips sour cream and black pepper 95g,lays,train,Polypropylene (PP),Plastic,5
+le coq mojito classic 0.33l,le,train,Clear Glass (GL),Glass,5
+le petit marseiliais hair mask 0.3l,le,train,Polypropylene (PP),Plastic,4
+le petit marseiliais hair mask cap 0.3l,le,train,Polypropylene (PP),Plastic,3
+lemonfarm beer 0.33l,lemonfarm,train,Aluminium (ALU),Metal,2
+lenor color detergent gold orchid 1.375l,lenor,val,High Density Polyethylene (HDPE),Plastic,12
+lenor color detergent gold orchid cap 1.375l,lenor,val,Polypropylene (PP),Plastic,1
+lenor coude orchidee 1.38l,lenor,val,Polyethylene Terephthalate (PET),Plastic,12
+lenor coude orchidee cap 1.38l,lenor,val,Polypropylene (PP),Plastic,1
+leonidas maitre chocolatier,leonidas,train,Steel (FE),Metal,2
+lidl alesto apricots dried and pitted 200g,lidl,train,Other Plastic (Other),Plastic,4
+lidl alesto cranberries 200g,lidl,train,Other Plastic (Other),Plastic,4
+lidl alesto walnuts 200g,lidl,train,Other Plastic (Other),Plastic,5
+lidl aromata aluminium foil,lidl,train,Paperboard (PAP),Paper,2
+lidl belbake brown sugar 500g,lidl,train,Polypropylene (PP),Plastic,4
+lidl bellarom essencia almond 250g,lidl,train,Paperboard (PAP),Paper,5
+lidl butter waffle biscuits 6x40g,lidl,train,Paperboard (PAP),Paper,4
+lidl crusti choc 100g,lidl,train,Polypropylene (PP),Plastic,2
+lidl eviva apple orange carrot 0.4l,lidl,train,Polyethylene Terephthalate (PET),Plastic,13
+lidl eviva apple orange carrot 1l,lidl,train,Polyethylene Terephthalate (PET),Plastic,9
+lidl eviva apple orange peach 1l,lidl,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+lidl eviva orange juice 1l,lidl,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,6
+lidl eviva orange juice cap 1l,lidl,train,High Density Polyethylene (HDPE),Plastic,1
+lidl flyer,lidl,train,Paper (PAP),Paper,3
+lidl galpo cow pow 0.5l,lidl,train,Polyethylene Terephthalate (PET),Plastic,12
+lidl galpo cow pow cap 0.5l,lidl,train,High Density Polyethylene (HDPE),Plastic,1
+lidl galpo cowpow 0.45l,lidl,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+lidl galpo strained cow's yogurt 1kg,lidl,train,Polypropylene (PP),Plastic,5
+lidl galpo strained cow's yogurt lid 1kg,lidl,train,Polypropylene (PP),Plastic,2
+lidl gelatelli double 280g,lidl,train,Paperboard (PAP),Paper,6
+lidl gelatelli double 70g,lidl,train,Polypropylene (PP),Plastic,2
+lidl glikanthi vanilla biscuits 200g,lidl,train,Polypropylene (PP),Plastic,4
+lidl golden mill tsoureki 490g,lidl,train,Polypropylene (PP),Plastic,4
+lidl high protein chocolate pudding 200g,lidl,train,Polypropylene (PP),Plastic,10
+lidl high protein vanilla pudding 200g,lidl,train,Polypropylene (PP),Plastic,5
+lidl high protein vanilla pudding label 200g,lidl,train,Polystyrene (PS),Plastic,1
+lidl high protein vanilla pudding top 200g,lidl,train,Aluminium (ALU),Metal,3
+lidl high protein yogurt 170g,lidl,train,Polypropylene (PP),Plastic,5
+lidl high protein yogurt berries 170g,lidl,train,Polypropylene (PP),Plastic,2
+lidl high protein yogurt top 170g,lidl,train,Aluminium (ALU),Metal,2
+lidl jean pierre croissants 5pcs,lidl,train,Polypropylene (PP),Plastic,3
+lidl jelly candies 400g,lidl,train,Polypropylene (PP),Plastic,5
+lidl jetgum euka menthol 45g,lidl,train,Low Density Polyethylene (LDPE),Plastic,2
+lidl milbona cream 200g,lidl,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,6
+lidl milbona cream cap 200g,lidl,train,High Density Polyethylene (HDPE),Plastic,1
+lidl mister choc cacao cream  400g,lidl,train,Polyethylene Terephthalate (PET),Plastic,5
+lidl noma peach juice 1l,lidl,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+lidl noma small lentils 500g,lidl,train,Polypropylene (PP),Plastic,4
+lidl potato gnocchi 500g,lidl,train,Other Plastic (Other),Plastic,4
+lidl snack day tortilla wraps 370g,lidl,train,Other Plastic (Other),Plastic,2
+lidl solevita orange juice 1l,lidl,train,Polyethylene Terephthalate (PET),Plastic,6
+lidl solevita orange juice cap 1l,lidl,train,High Density Polyethylene (HDPE),Plastic,1
+lidl sondey neo 154g,lidl,train,Polypropylene (PP),Plastic,2
+lidl waffles 250g,lidl,train,Polypropylene (PP),Plastic,4
+lidl water bottle 1.5l,lidl,train,Polyethylene Terephthalate (PET),Plastic,14
+life apple orange carrot 1.5l,life,train,Polyethylene Terephthalate (PET),Plastic,12
+life apple orange carrot cap 1.5l,life,train,High Density Polyethylene (HDPE),Plastic,1
+life tsai ceylon peach 0.5l,life,train,Polyethylene Terephthalate (PET),Plastic,12
+life tsai ceylon peach cap 0.5l,life,train,High Density Polyethylene (HDPE),Plastic,1
+life tsai detox 0.5l,life,train,Polyethylene Terephthalate (PET),Plastic,12
+life tsai detox cap 0.5l,life,train,High Density Polyethylene (HDPE),Plastic,1
+life tsai uplift 0.5l,life,train,Polyethylene Terephthalate (PET),Plastic,12
+likas goat yogurt 0.22l,likas,train,Polypropylene (PP),Plastic,4
+limburg champignons 400g,limburg,test,Steel (FE),Metal,3
+lipton black tea lemon tea bags 20pcs,lipton,test,Paperboard (PAP),Paper,4
+lipton ice tea peach zero sugar 0.5l,lipton,test,Polyethylene Terephthalate (PET),Plastic,8
+lipton lemon green ice tea 0.5l,lipton,test,Polyethylene Terephthalate (PET),Plastic,13
+lipton peach ice tea 0.5l,lipton,test,Polyethylene Terephthalate (PET),Plastic,12
+lipton peach ice tea cap 0.5l,lipton,test,High Density Polyethylene (HDPE),Plastic,1
+lipton peach ice tea label 0.5l,lipton,test,Other Plastic (Other),Plastic,1
+livergy pyjama shorts,livergy,train,Paperboard (PAP),Paper,2
+logitech g90 box,logitech,train,Paperboard (PAP),Paper,4
+lor espresso lungo profondo 260g,lor,train,Paperboard (PAP),Paper,7
+lost 51 cold brew 0.23l,lost,train,Aluminium (ALU),Metal,2
+loulis self raising flour 500g,loulis,train,Polypropylene (PP),Plastic,3
+loumidis greek coffee 194g,loumidis,test,Polypropylene (PP),Plastic,2
+loutraki water bottle 0.5l,loutraki,train,Polyethylene Terephthalate (PET),Plastic,14
+loutraki water bottle cap 0.5l,loutraki,train,High Density Polyethylene (HDPE),Plastic,1
+lucas vanilia 300g,lucas,train,Polypropylene (PP),Plastic,4
+lucas vanilia top 300g,lucas,train,Polypropylene (PP),Plastic,4
+lux hand wash orchid 0.75l,lux,train,Other Plastic (Other),Plastic,6
+lykas choco time 0.25l,lykas,train,Polyethylene Terephthalate (PET),Plastic,12
+lykas choco time cap 0.25l,lykas,train,High Density Polyethylene (HDPE),Plastic,1
+magic double chocolate delux 310g,magic,train,Polypropylene (PP),Plastic,3
+magic double chocolate delux cap 310g,magic,train,Polypropylene (PP),Plastic,2
+masoutis dish soap 4l,masoutis,train,Polyethylene Terephthalate (PET),Plastic,12
+masoutis dish soap cap 4l,masoutis,train,High Density Polyethylene (HDPE),Plastic,1
+masoutis plastic fruit container,masoutis,train,Polyethylene Terephthalate (PET),Plastic,4
+masoutis plastic fruit container cap,masoutis,train,Polyethylene Terephthalate (PET),Plastic,2
+masoutis salt chips 300g,masoutis,train,Polypropylene (PP),Plastic,3
+masoutis salty crackers 40g,masoutis,train,Polypropylene (PP),Plastic,3
+masoutis sunflower seed bread sticks 400g,masoutis,train,Polypropylene (PP),Plastic,4
+masoutis tzatziki 300g,masoutis,train,Polypropylene (PP),Plastic,6
+masoutis tzatziki top 300g,masoutis,train,Polypropylene (PP),Plastic,2
+medicine guides,medicine,train,Paper (PAP),Paper,1
+meditrast hand disinfectant 0.5l,meditrast,train,High Density Polyethylene (HDPE),Plastic,12
+melissa linguine 500g,melissa,train,Polypropylene (PP),Plastic,2
+melissa rigatone 500g,melissa,train,Polypropylene (PP),Plastic,4
+melissa spaghetti n6 500g,melissa,train,Polypropylene (PP),Plastic,3
+melissa taliatelles 500g,melissa,train,Polypropylene (PP),Plastic,4
+mentos pure cooler lemonade 28g,mentos,val,Polypropylene (PP),Plastic,4
+mentos pure cooler lemonade lid 28g,mentos,val,Low Density Polyethylene (LDPE),Plastic,1
+mentos pure fresh bubble 60g,mentos,val,Polypropylene (PP),Plastic,5
+mentos pure fresh bubble cap 60g,mentos,val,High Density Polyethylene (HDPE),Plastic,1
+mentos pure fresh cherry 87g,mentos,val,Polypropylene (PP),Plastic,8
+mentos pure fresh cherry cap 87g,mentos,val,High Density Polyethylene (HDPE),Plastic,1
+mentos pure fresh mint 30g,mentos,val,Paperboard (PAP),Paper,2
+mentos pure fresh spearmint 30g,mentos,val,Paperboard (PAP),Paper,3
+mevgal goat yogurt 220g,mevgal,train,Polypropylene (PP),Plastic,4
+mevgal goat yogurt cap 220g,mevgal,train,Polypropylene (PP),Plastic,2
+mevgal macedonian milk 1.5% 1l,mevgal,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+mevgal macedonian milk 1l,mevgal,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+mevgal macedonian milk cap 1l,mevgal,train,High Density Polyethylene (HDPE),Plastic,1
+mevgal milk 1.5% 1l,mevgal,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+mevgal strained yogurt 2% 200g,mevgal,train,Polypropylene (PP),Plastic,2
+mi body scale 2,mi,train,Cardboard (PAP),Paper,9
+mildona sweetened condensed milk 397g,mildona,train,Steel (FE),Metal,2
+milka raspberry creme 100g,milka,train,Polypropylene (PP),Plastic,3
+milly milk chocolate double caramel 100g,milly,train,Polypropylene (PP),Plastic,2
+misko risoni large 500g,misko,train,Polypropylene (PP),Plastic,2
+misko spaghetti no.6 500g,misko,train,Polypropylene (PP),Plastic,2
+mitsikeli sparkling lemon 0.5l,mitsikeli,train,Polyethylene Terephthalate (PET),Plastic,14
+mitsikeli water bottle 0.5l,mitsikeli,train,Polyethylene Terephthalate (PET),Plastic,13
+mitsikeli water bottle 1.5l,mitsikeli,train,Polyethylene Terephthalate (PET),Plastic,12
+mitsikeli water bottle cap 1.5l,mitsikeli,train,High Density Polyethylene (HDPE),Plastic,1
+monosodil 60mg 14pcs,monosodil,train,Paperboard (PAP),Paper,2
+monster energy 0.5l,monster,train,Aluminium (ALU),Metal,3
+monster mango loco 0.5l,monster,train,Aluminium (ALU),Metal,3
+mpaxari loxandra 45g,mpaxari,train,Paperboard (PAP),Paper,2
+mpekas family burrata 150g,mpekas,train,Polypropylene (PP),Plastic,4
+mpekas family burrata lid 150g,mpekas,train,Polypropylene (PP),Plastic,2
+mr.grand chlorogel laventer 1.25l,mr.grand,train,High Density Polyethylene (HDPE),Plastic,12
+mr.grand milk 1l,mr.grand,train,Paper/Cardboard + Plastic (C/PAP),Composite,7
+mr.grand milk cap 1l,mr.grand,train,High Density Polyethylene (HDPE),Plastic,1
+mr.grand paper towels 90pcs,mr.grand,train,Paper/Cardboard + Plastic (C/PAP),Composite,4
+mrgrand wine vinegar 0.4l,mrgrand,train,Polyethylene Terephthalate (PET),Plastic,2
+mystique tropicana 0.12l,mystique,train,Clear Glass (GL),Glass,6
+naturetech power pro soft cookies 80g,naturetech,train,Polypropylene (PP),Plastic,2
+nektar gazoza 0.33l,nektar,train,Polyethylene Terephthalate (PET),Plastic,12
+nektar gazoza cap 0.33l,nektar,train,High Density Polyethylene (HDPE),Plastic,1
+neogal milk 1l,neogal,train,Paper/Cardboard + Plastic (C/PAP),Composite,6
+nero nero 70% lampone 75g,nero,train,Paperboard (PAP),Paper,2
+nescafe classic 50g,nescafe,train,Steel (FE),Metal,4
+nescafe gold iced cappuccino 108.5g,nescafe,train,Paperboard (PAP),Paper,4
+nespresso capsules arpegio 53g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso capsules chiaro 48g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso capsules nicaragua 50g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso capsules stockholm lungo 60g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso pods india 55g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso pods paris espresso 56g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso pods vienna lungo 55g,nespresso,train,Paperboard (PAP),Paper,4
+nespresso pods volluto 49g,nespresso,train,Paperboard (PAP),Paper,4
+nestle fitness cocoa protein bars 80g,nestle,train,Paperboard (PAP),Paper,4
+nestle fitness dark chocolate 540g,nestle,train,Paperboard (PAP),Paper,5
+newspaper,newspaper,train,Paper (PAP),Paper,2
+niovi water bottle 1.5l,niovi,train,Polyethylene Terephthalate (PET),Plastic,12
+nivea black and white 0.15l,nivea,test,Aluminium (ALU),Metal,3
+nivea men shaving foam 0.25l,nivea,test,Aluminium (ALU),Metal,2
+nivea men shaving foam top 0.25l,nivea,test,Polypropylene (PP),Plastic,1
+nivea orange and bamboo milk body wash 0.75l,nivea,test,High Density Polyethylene (HDPE),Plastic,12
+nivea orange and bamboo milk body wash cap 0.75l,nivea,test,Polypropylene (PP),Plastic,2
+nivea rinfrescante 0.2l,nivea,test,Polyethylene Terephthalate (PET),Plastic,12
+nivea rinfrescante cap 0.2l,nivea,test,Polypropylene (PP),Plastic,1
+nivea sun protect and moisture 0.3l,nivea,test,High Density Polyethylene (HDPE),Plastic,4
+nounou evaporated milk ligth 170g,nounou,val,Steel (FE),Metal,3
+nounou light cream 0.2l,nounou,val,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,3
+noxzema memories 0.05l,noxzema,test,Clear Glass (GL),Glass,6
+noxzema memories flowers 0.05l,noxzema,test,Clear Glass (GL),Glass,3
+noxzema men pilot 2pcs,noxzema,test,Paperboard (PAP),Paper,2
+noxzema men shaving foam cocoa butter 0.3l,noxzema,test,Steel (FE),Metal,3
+noxzema men shaving foam cocoa butter top 0.3l,noxzema,test,Polypropylene (PP),Plastic,2
+noxzema minerals roll on 2x50ml,noxzema,test,Paperboard (PAP),Paper,4
+noxzeman antiperspirant spray 0.15l,noxzeman,train,Steel (FE),Metal,3
+nuii australian macadamia 0.09l,nuii,train,Polypropylene (PP),Plastic,3
+nuii texan pecan 0.09l,nuii,train,Polypropylene (PP),Plastic,2
+nutri valley granola dark chocolate 375g,nutri,train,Paperboard (PAP),Paper,2
+nutri valley granola milk chocolate 450g,nutri,train,Paperboard (PAP),Paper,4
+old prague 0.5l,old,train,Aluminium (ALU),Metal,2
+old spice white water deodorant stick 0.05l,old,train,Polypropylene (PP),Plastic,4
+olympos 9 fruit juice 0.5l,olympos,val,Polyethylene Terephthalate (PET),Plastic,14
+olympos 9 fruit juice cap 0.5l,olympos,val,High Density Polyethylene (HDPE),Plastic,1
+olympos almond blueberry dessert 150g,olympos,val,Polypropylene (PP),Plastic,4
+olympos almond blueberry dessert top 150g,olympos,val,Aluminium (ALU),Metal,2
+olympos almond strawberry dessert 150g,olympos,val,Polypropylene (PP),Plastic,4
+olympos almond strawberry dessert top 150g,olympos,val,Aluminium (ALU),Metal,2
+olympos ice tea cap 0.5l,olympos,val,High Density Polyethylene (HDPE),Plastic,1
+olympos ice tea lemon 0.5l,olympos,val,Polyethylene Terephthalate (PET),Plastic,12
+olympos ice tea lemon zero sugar 0.5l,olympos,val,Polyethylene Terephthalate (PET),Plastic,14
+olympos ice tea lemon zero sugar cap 0.5l,olympos,val,High Density Polyethylene (HDPE),Plastic,1
+olympos ice tea peach zero sugar 0.5l,olympos,val,Polyethylene Terephthalate (PET),Plastic,14
+olympos ice tea strawberry 0.5l,olympos,val,Polyethylene Terephthalate (PET),Plastic,6
+olympos pomegranate 0.25l,olympos,val,Polyethylene Terephthalate (PET),Plastic,12
+olympos pomegranate cap 0.25l,olympos,val,High Density Polyethylene (HDPE),Plastic,1
+olympos yogurt 2% 200g,olympos,val,Polypropylene (PP),Plastic,2
+omo lavender 2.25kg,omo,test,Cardboard (PAP),Paper,5
+omo levanter liquid laundry detergent 2.25l,omo,test,High Density Polyethylene (HDPE),Plastic,13
+omo levanter liquid laundry detergent cap 2.25l,omo,test,Polypropylene (PP),Plastic,1
+one use container 100g,item:one use container 100g,train,Polypropylene (PP),Plastic,3
+oralb 0.075l,oralb,train,Plastic + Aluminium (C/PE),Composite,6
+oralb 3d white 0.075l,oralb,train,Paperboard (PAP),Paper,4
+ori pellas water bottle 0.5l,ori,train,Polyethylene Terephthalate (PET),Plastic,14
+otrivin 0.01l,otrivin,test,Paperboard (PAP),Paper,3
+ouzounouglou coffee 193g,ouzounouglou,train,Plastic + Aluminium (C/PE),Composite,5
+packaging plastic bag,packaging,val,Other Plastic (Other),Plastic,3
+packaging styrofoam,packaging,val,Polystyrene (PS),Plastic,2
+packing bag,packing,train,Other Plastic (Other),Plastic,3
+paiko water bottle 1.5l,paiko,train,Polyethylene Terephthalate (PET),Plastic,14
+paiko water bottle 1l,paiko,train,Polyethylene Terephthalate (PET),Plastic,11
+paiko water bottle cap 1.5l,paiko,train,High Density Polyethylene (HDPE),Plastic,1
+palmolive handwash 0.9l,palmolive,train,Other Plastic (Other),Plastic,5
+palmolive handwash eucalyptus 0.9l,palmolive,train,Other Plastic (Other),Plastic,6
+pantene pro-v shamboo 1l,pantene,train,High Density Polyethylene (HDPE),Plastic,12
+papadopoulos breadsticks 200g,papadopoulos,val,Polypropylene (PP),Plastic,4
+papadopoulos choco orange 150g,papadopoulos,val,Paperboard (PAP),Paper,4
+papadopoulos cookies chocolate and orange pieces 180g,papadopoulos,val,Paperboard (PAP),Paper,4
+papadopoulos cookies with chocolate pieces 180g,papadopoulos,val,Paperboard (PAP),Paper,4
+papadopoulos cream crackers wheat 165g,papadopoulos,val,Polypropylene (PP),Plastic,4
+papadopoulos multicereal biscuits 175g,papadopoulos,val,Paper/Cardboard + Plastic (C/PAP),Composite,5
+papadopoulos multicereal biscuits plastic 175g,papadopoulos,val,Polyethylene Terephthalate (PET),Plastic,2
+papadopoulos sandwich biscuits strawberry 200g,papadopoulos,val,Polypropylene (PP),Plastic,2
+papadopoulou speculoos ginger biscuit 5.8g,papadopoulou,test,Polypropylene (PP),Plastic,2
+papadopoulou wheat rusks 510g,papadopoulou,test,Polypropylene (PP),Plastic,2
+papageorgiou farm strong flour 1kg,papageorgiou,train,Polyethylene Terephthalate (PET),Plastic,3
+papoutsanis aromatics ylang ylang 0.15l,papoutsanis,val,High Density Polyethylene (HDPE),Plastic,14
+papoutsanis aromatics ylang ylang cap 0.15l,papoutsanis,val,Polypropylene (PP),Plastic,2
+papoutsanis karavaki moisturizing shampoo 0.6l,papoutsanis,val,Polyethylene Terephthalate (PET),Plastic,13
+papoutsanis magnolia soap,papoutsanis,val,Paperboard (PAP),Paper,2
+papoutsanis skin essentials body lotion 0.033l,papoutsanis,val,Polyethylene Terephthalate (PET),Plastic,10
+pappou cigarette filters 100pcs,pappou,train,Paperboard (PAP),Paper,2
+patago thermos package 0.47l,patago,train,Paperboard (PAP),Paper,4
+pepsi 1.5l,pepsi,train,Polyethylene Terephthalate (PET),Plastic,12
+pepsi max 1.5l,pepsi,train,Polyethylene Terephthalate (PET),Plastic,12
+peri ergasias newspaper,peri,test,Paper (PAP),Paper,2
+perrier lime 0.25l,perrier,train,Aluminium (ALU),Metal,3
+peter stuycesant blue 24pcs,peter,train,Paperboard (PAP),Paper,2
+pikri forbidden ipa 0.33l,pikri,train,Brown Glass (GL),Glass,2
+pikri ipa 0.33l,pikri,train,Brown Glass (GL),Glass,2
+plastic bag,item:plastic bag,train,High Density Polyethylene (HDPE),Plastic,2
+plastic bag about you,about you,train,Low Density Polyethylene (LDPE),Plastic,2
+plastic bowl,item:plastic bowl,train,Polystyrene (PS),Plastic,1
+plastic outer bag about you,about you,train,Low Density Polyethylene (LDPE),Plastic,1
+plastic packaging,item:plastic packaging,train,Low Density Polyethylene (LDPE),Plastic,3
+plastic padding bag,plastic padding bag,train,Other Plastic (Other),Plastic,4
+plastic padding bag big,plastic padding bag,train,Other Plastic (Other),Plastic,2
+plastic padding bag huge,plastic padding bag,train,Other Plastic (Other),Plastic,1
+plastic padding bag small,plastic padding bag,train,Other Plastic (Other),Plastic,4
+pomegranate juice 0.25l,pomegranate,train,Clear Glass (GL),Glass,6
+pradaxa 100mg 60pcs,pradaxa,train,Paperboard (PAP),Paper,2
+primavera fabric softener jasmine 1.5l,primavera,train,Polyethylene Terephthalate (PET),Plastic,12
+primavera fabric softener jasmine cap 1.5l,primavera,train,Polypropylene (PP),Plastic,1
+pronto glory 1l,pronto,train,High Density Polyethylene (HDPE),Plastic,12
+pronto glory cap 1l,pronto,train,Polypropylene (PP),Plastic,1
+qconnect heavy duty cutter,qconnect,train,Paperboard (PAP),Paper,2
+quaker cereal cookie and cream 450g,quaker,train,Paperboard (PAP),Paper,4
+quaker wheat oats 500g,quaker,train,Polypropylene (PP),Plastic,4
+rea orange juice 0.25l,rea,train,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,3
+retsina georgiadi 1.5l,retsina,train,Polyethylene Terephthalate (PET),Plastic,6
+retsina georgiadi cap 1.5l,retsina,train,High Density Polyethylene (HDPE),Plastic,1
+rico wc gel 0.75l,rico,train,High Density Polyethylene (HDPE),Plastic,8
+rico wc gel cap 0.75l,rico,train,High Density Polyethylene (HDPE),Plastic,1
+rio mare insalatissime 160g,rio,val,Aluminium (ALU),Metal,3
+rio mare insalatissime couscous 160g 2pcs,rio,val,Paperboard (PAP),Paper,2
+rio mare tuna 160g,rio,val,Steel (FE),Metal,4
+rio mare tuna in olive oil 160g,rio,val,Steel (FE),Metal,2
+roshen yummi gummi 70g,roshen,train,Polypropylene (PP),Plastic,3
+roshen yummi gummi fizzy worms 70g,roshen,train,Polypropylene (PP),Plastic,5
+roshen yummi gummi rainbow belts 70g,roshen,train,Polypropylene (PP),Plastic,5
+royal ionian ginger ale lemon 0.33l,royal,train,Clear Glass (GL),Glass,3
+salonikia beer 0.33l,salonikia,train,Brown Glass (GL),Glass,2
+samsung tv installation guide,samsung,val,Paper (PAP),Paper,3
+sanex expert skin health 0.6l,sanex,train,High Density Polyethylene (HDPE),Plastic,12
+sanex expert skin health cap 0.6l,sanex,train,Polypropylene (PP),Plastic,1
+sangria don simon 1l,sangria,test,Paper/Cardboard + Plastic + Aluminum (C/PAP),Composite,7
+sangria don simon cap 1l,sangria,test,Polypropylene (PP),Plastic,1
+sanitas aluminium foil,sanitas,train,Paperboard (PAP),Paper,3
+sanitas baking paper,sanitas,train,Paperboard (PAP),Paper,2
+sanitas membrane,sanitas,train,Paperboard (PAP),Paper,2
+sanola sunflower oil 1l,sanola,train,Polyethylene Terephthalate (PET),Plastic,8
+schweppes bitter lemon 0.33l,schweppes,train,Aluminium (ALU),Metal,2
+schweppes lemonade 0.33l,schweppes,train,Aluminium (ALU),Metal,2
+schweppes orangeade 0.33l,schweppes,train,Aluminium (ALU),Metal,2
+schweppes pink grapefruit 0.33l,schweppes,train,Aluminium (ALU),Metal,2
+scotch-brite dish sponge,scotch-brite,train,Polypropylene (PP),Plastic,2
+sea and sky shampoo contitioner 0.03l,sea,train,Polyethylene Terephthalate (PET),Plastic,2
+seli water bottle 1.5l,seli,train,Polyethylene Terephthalate (PET),Plastic,14
+seli water bottle 1l,seli,train,Polyethylene Terephthalate (PET),Plastic,11
+seli water bottle cap 1.5l,seli,train,High Density Polyethylene (HDPE),Plastic,1
+seli water bottle cap 1l,seli,train,High Density Polyethylene (HDPE),Plastic,1
+sensodyne repair 0.075l,sensodyne,val,Plastic + Aluminium (C/PE),Composite,6
+septona baby chamomile 80pcs,septona,train,Other Plastic (Other),Plastic,2
+sergal ayran 1.5% 0.5l,sergal,test,Polyethylene Terephthalate (PET),Plastic,12
+sergal ayran 1.5% cap 0.5l,sergal,test,High Density Polyethylene (HDPE),Plastic,1
+sergal milk 1.5% 1l,sergal,test,Paper/Cardboard + Plastic (C/PAP),Composite,6
+sergal milk 1l,sergal,test,Paper/Cardboard + Plastic (C/PAP),Composite,6
+sloggi tanga 3pcs,sloggi,train,Paper/Cardboard + Plastic (C/PAP),Composite,2
+small packaging plastic bag,item:small packaging plastic bag,train,Other Plastic (Other),Plastic,3
+soft container,soft,test,Low Density Polyethylene (LDPE),Plastic,7
+soft container cap,soft,test,Polypropylene (PP),Plastic,2
+softcare disposable syringes 100pcs,softcare,train,Cardboard (PAP),Paper,4
+softex giga 100pcs,softex,train,Low Density Polyethylene (LDPE),Plastic,4
+sostar hypericum oil 0.05l,sostar,train,Paperboard (PAP),Paper,3
+sostar sun protective milk 0.05l,sostar,train,Paperboard (PAP),Paper,4
+soupline complete care 1.25l,soupline,test,Polyethylene Terephthalate (PET),Plastic,12
+soupline complete care cap 1.25l,soupline,test,High Density Polyethylene (HDPE),Plastic,1
+soupline iris and violet fabric softener 1.1l,soupline,test,High Density Polyethylene (HDPE),Plastic,12
+soupline iris and violet fabric softeners cap 1.1l,soupline,test,Polypropylene (PP),Plastic,1
+souroti carbonated water can 0.33l,souroti,train,Aluminium (ALU),Metal,3
+souroti sparkling lemon 0.33l 6pcs,souroti,train,Low Density Polyethylene (LDPE),Plastic,2
+souroti sparkling lemon and lime 0.33l,souroti,train,Aluminium (ALU),Metal,2
+sprite zero sugar 0.33l,sprite,train,Aluminium (ALU),Metal,2
+sprite zero sugar lemon-lime 0.5l,sprite,train,Polyethylene Terephthalate (PET),Plastic,13
+sprite zero sugar lemon-lime cap 0.5l,sprite,train,High Density Polyethylene (HDPE),Plastic,1
+starbucks capsules creamy vanilla 51g,starbucks,train,Paperboard (PAP),Paper,4
+starbucks capsules guatemala 52g,starbucks,train,Paperboard (PAP),Paper,4
+starbucks espresso roast 18pcs,starbucks,train,Paperboard (PAP),Paper,4
+starbucks pods breakfast blend 56g,starbucks,train,Paperboard (PAP),Paper,4
+starbucks pods creamy vanilla 51g,starbucks,train,Paperboard (PAP),Paper,4
+starbucks pods espresso roast 101g,starbucks,train,Paperboard (PAP),Paper,5
+starbucks pods house blend 57g,starbucks,train,Paperboard (PAP),Paper,4
+starbucks pods italian style roast 56g,starbucks,train,Paperboard (PAP),Paper,4
+steam brew imperial stout 0.5l,steam,train,Aluminium (ALU),Metal,2
+stergiou tsoureki  300g,stergiou,train,Polyethylene Terephthalate (PET),Plastic,2
+sustenium biorythm3 43.5g,sustenium,train,Paperboard (PAP),Paper,4
+sym ultra chloro lemon 1.25l,sym,train,High Density Polyethylene (HDPE),Plastic,12
+tamnavulin 0.7l,tamnavulin,train,Clear Glass (GL),Glass,5
+teachers 0.7l,teachers,train,Clear Glass (GL),Glass,5
+tears naturale free med 30pcs,tears,train,Paperboard (PAP),Paper,2
+thassos throuba olives 600g,thassos,train,Polypropylene (PP),Plastic,5
+thassos throuba olives top 600g,thassos,train,Polypropylene (PP),Plastic,2
+the body shop wild argan oil 0.25l,the body shop,train,Polyethylene Terephthalate (PET),Plastic,11
+the first rubbing alcohol 0.42l,item:the first rubbing alcohol 0.42l,train,Polyethylene Terephthalate (PET),Plastic,4
+theoni water bottle 0.5l,theoni,train,Polyethylene Terephthalate (PET),Plastic,12
+theoni water bottle 1.5l,theoni,train,Polyethylene Terephthalate (PET),Plastic,12
+theoni water bottle cap 0.5l,theoni,train,High Density Polyethylene (HDPE),Plastic,1
+theoni water bottle cap 1.5l,theoni,train,High Density Polyethylene (HDPE),Plastic,1
+thermi cow yogurt 220g,thermi,train,Polypropylene (PP),Plastic,5
+thermi goat yogurt 220g,thermi,train,Polypropylene (PP),Plastic,4
+thermi goat yogurt top 220g,thermi,train,Polypropylene (PP),Plastic,2
+tiger charging cable box,tiger,train,Paperboard (PAP),Paper,2
+tiger chocolate fondue set,tiger,train,Cardboard (PAP),Paper,4
+toblerone ice cream 65g,toblerone,train,Polypropylene (PP),Plastic,3
+toilet paper roll,toilet,train,Cardboard (PAP),Paper,2
+top balsamic vinegar 0.25l,top,train,Brown Glass (GL),Glass,9
+top white vinegar 0.35l,top,train,Polyethylene Terephthalate (PET),Plastic,6
+tottis serenata 48g,tottis,train,Polypropylene (PP),Plastic,2
+tottis serenata peanut butter 33g,tottis,train,Polypropylene (PP),Plastic,3
+tpstep birthday candle,tpstep,train,Paperboard (PAP),Paper,1
+tpstep birthday candle 2,tpstep,train,Polyvinyl Chloride (PVC),Plastic,3
+tpstep birthday candle 6,tpstep,train,Polyvinyl Chloride (PVC),Plastic,2
+traditional margarine 400g,traditional,train,Polypropylene (PP),Plastic,4
+traditional margarine top 400g,traditional,train,Polypropylene (PP),Plastic,2
+traganoules greektomatos.gr,traganoules,train,Polyethylene Terephthalate (PET),Plastic,5
+traganoules greektomatos.gr top,traganoules,train,Polyethylene Terephthalate (PET),Plastic,2
+trata anchovies in olive 100g,trata,train,Aluminium (ALU),Metal,3
+trata anchovies in olive lid 100g,trata,train,Aluminium (ALU),Metal,2
+trata tuna 160g,trata,train,Steel (FE),Metal,3
+trata tuna 3x80g,trata,train,Paperboard (PAP),Paper,2
+trata tuna 80g,trata,train,Steel (FE),Metal,1
+trata tuna lid 160g,trata,train,Steel (FE),Metal,1
+tresemme keratin smooth 0.4l,tresemme,train,High Density Polyethylene (HDPE),Plastic,4
+tronic aa 4pcs,tronic,train,Paper/Cardboard + Plastic (C/PAP),Composite,3
+tropiki session ipa 0.44l,tropiki,train,Aluminium (ALU),Metal,2
+tsakiris chips sour cream and onion 120g,tsakiris,train,Polypropylene (PP),Plastic,4
+tsakiris granola dark chocolate 500g,tsakiris,train,Paperboard (PAP),Paper,4
+tsakiris granola high protein 500g,tsakiris,train,Paperboard (PAP),Paper,4
+tsakiris granola high protein bag 500g,tsakiris,train,Polypropylene (PP),Plastic,2
+tuborg mango passionfruit 0.33l,tuborg,train,Aluminium (ALU),Metal,3
+tuborg pineapple lime 0.33l,tuborg,train,Aluminium (ALU),Metal,3
+tuborg soda lemon 0.33l,tuborg,train,Aluminium (ALU),Metal,2
+tuborg tonic water 0.33l,tuborg,train,Aluminium (ALU),Metal,3
+tuborg tonic water 6pcs,tuborg,train,Low Density Polyethylene (LDPE),Plastic,2
+tullamore 0.7l,tullamore,test,Clear Glass (GL),Glass,5
+turbox micro usb,turbox,train,Cardboard (PAP),Paper,3
+tuvunu sparkling water 0.33l,tuvunu,train,Aluminium (ALU),Metal,3
+tuvunu tea honey and lemon 0.33l,tuvunu,train,Aluminium (ALU),Metal,3
+ultrex colored and damaged hair repair 0.35l,ultrex,train,High Density Polyethylene (HDPE),Plastic,10
+ultrex cool sport menthol 0.36l,ultrex,train,High Density Polyethylene (HDPE),Plastic,10
+ultrex cool sport menthol cap 0.36l,ultrex,train,Polypropylene (PP),Plastic,1
+unisept mouthwash 0.25l,unisept,train,Paperboard (PAP),Paper,5
+unknown detergent cap,item:unknown detergent cap,train,Polypropylene (PP),Plastic,1
+unknown soap cap,item:unknown soap cap,train,Polypropylene (PP),Plastic,1
+used book,used,train,Paper (PAP),Paper,4
+vanish washer cleaner 0.25l,vanish,train,High Density Polyethylene (HDPE),Plastic,12
+vanish washer cleaner cap 0.25l,vanish,train,Polypropylene (PP),Plastic,1
+vasiliki retsina 0.5l,vasiliki,train,Clear Glass (GL),Glass,6
+velvet disinfectant 0.75l,velvet,train,Polyethylene Terephthalate (PET),Plastic,11
+vergina lager 0.33l,vergina,train,Aluminium (ALU),Metal,3
+vergina lager 0.33l 6pcs,vergina,train,Paperboard (PAP),Paper,2
+vergina lager 0.5l,vergina,train,Aluminium (ALU),Metal,2
+vergina lager 12pcs,vergina,train,Cardboard (PAP),Paper,4
+vergina lager bottle 0.5l,vergina,train,Brown Glass (GL),Glass,4
+vergina lager six pack,vergina,train,Paperboard (PAP),Paper,2
+vergina lemon radler 0.33l,vergina,train,Aluminium (ALU),Metal,3
+vergina red bottle 0.5l,vergina,train,Brown Glass (GL),Glass,4
+viakal classic 0.75l,viakal,train,High Density Polyethylene (HDPE),Plastic,12
+vicko flyer,vicko,train,Paper (PAP),Paper,2
+vidal almond body wash 0.75l,vidal,train,High Density Polyethylene (HDPE),Plastic,12
+vikos cola 1.5l,vikos,train,Polyethylene Terephthalate (PET),Plastic,12
+vikos pink grapefruit 0.33l,vikos,train,Polyethylene Terephthalate (PET),Plastic,14
+vikos pink grapefruit cap 0.33l,vikos,train,High Density Polyethylene (HDPE),Plastic,1
+vikos water bottle 0.5l,vikos,train,Polyethylene Terephthalate (PET),Plastic,12
+vikos water bottle 1.5l,vikos,train,Polyethylene Terephthalate (PET),Plastic,14
+vikos water bottle 1l,vikos,train,Polyethylene Terephthalate (PET),Plastic,12
+vikos water bottle cap 0.5l,vikos,train,High Density Polyethylene (HDPE),Plastic,1
+vikos water bottle cap 1.5l,vikos,train,High Density Polyethylene (HDPE),Plastic,1
+vikos water bottle cap 1l,vikos,train,High Density Polyethylene (HDPE),Plastic,1
+viofer 300mg,viofer,train,Paperboard (PAP),Paper,4
+violanta cookies zero 170g,violanta,train,Paperboard (PAP),Paper,4
+vitam soft 200g,vitam,train,Polypropylene (PP),Plastic,4
+vitam soft top 200g,vitam,train,Polypropylene (PP),Plastic,3
+vlaha yogurt goat 200g,vlaha,train,Polystyrene (PS),Plastic,4
+w5 cockpit spray 0.3l,w5,train,Steel (FE),Metal,2
+w5 cockpit spray cap 0.3l,w5,train,Polypropylene (PP),Plastic,1
+w5 dishwasher cleaner 0.5l,w5,train,High Density Polyethylene (HDPE),Plastic,8
+w5 dishwasher cleaner cap 0.5l,w5,train,Polypropylene (PP),Plastic,1
+w5 grout cleaner 0.75l,w5,train,High Density Polyethylene (HDPE),Plastic,13
+w5 ocean fresh 1l,w5,train,Polyethylene Terephthalate (PET),Plastic,7
+w5 window and glass cleaner lemon 1l,w5,train,Polyethylene Terephthalate (PET),Plastic,6
+wrapper,wrapper,train,Low Density Polyethylene (LDPE),Plastic,1
+xenia capers 105g,xenia,val,Clear Glass (GL),Glass,6
+zagori sparkling green apple 0.5l,zagori,train,Polyethylene Terephthalate (PET),Plastic,11
+zagori sparkling green apple cap 0.5l,zagori,train,High Density Polyethylene (HDPE),Plastic,1
+zagori sparkling lemon 0.5l,zagori,train,Polyethylene Terephthalate (PET),Plastic,12
+zagori sparkling lemon can 0.33l,zagori,train,Aluminium (ALU),Metal,3
+zagori sparkling lemon can cap 0.33l,zagori,train,High Density Polyethylene (HDPE),Plastic,1
+zagori sparkling peach can 0.33l,zagori,train,Aluminium (ALU),Metal,2
+zagori water bottle 0.5l,zagori,train,Polyethylene Terephthalate (PET),Plastic,12
+zagori water bottle 1.5l,zagori,train,Polyethylene Terephthalate (PET),Plastic,12
+zagori water bottle 1l,zagori,train,Polyethylene Terephthalate (PET),Plastic,14
+zagori water bottle cap 1.5l,zagori,train,High Density Polyethylene (HDPE),Plastic,1
+zagori water bottle cap 1l,zagori,train,High Density Polyethylene (HDPE),Plastic,1
+zanae peeled chopped tomatoes 400g,zanae,train,Steel (FE),Metal,5
+zte router,zte,val,Cardboard (PAP),Paper,5
