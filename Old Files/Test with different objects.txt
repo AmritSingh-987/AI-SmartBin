@@ -1,0 +1,84 @@
+Step 1 — Take pictures (Raspberry Pi)
+
+	cd /home/pi/smartbin
+	source .venv/bin/activate
+	GST_PLUGIN_PATH="$HOME/libcamera/build/src/gstreamer" python capture_two_cameras.py
+
+
+Step 2 — Download pictures (Windows laptop)
+Open Windows PowerShell, not the Raspberry Pi terminal.
+
+	$folder = "C:\Users\anwar\Downloads\IoT1\SmartBin_Test_Photos"
+	New-Item -ItemType Directory -Force -Path $folder | Out-Null
+
+	Download Camera 1: scp pi@10.196.58.86:/home/pi/smartbin/camera1.jpg "$folder\camera1.jpg"
+	Download Camera 2: scp pi@10.196.58.86:/home/pi/smartbin/camera2.jpg "$folder\camera2.jpg"
+
+	Preview the pictures:	Start-Process "$folder\camera1.jpg"
+				Start-Process "$folder\camera2.jpg"
+
+Step 3 — Test all four AI models (Raspberry Pi)
+python - <<'PY'
+from ultralytics import YOLO
+
+ROOT = "/home/pi/smartbin"
+
+models = {
+    "GWD (17 classes)": (
+        f"{ROOT}/models/gwd_smartbin_17class_best.pt",
+        "classify"
+    ),
+    "RealWaste (9 classes)": (
+        f"{ROOT}/runs/classify/realwaste_full_v1/weights/best.pt",
+        "classify"
+    ),
+    "MMoRWaD (5 classes)": (
+        f"{ROOT}/models/mmorwad_5class_v1_best.pt",
+        "classify"
+    ),
+    "TACO (60 classes)": (
+        f"{ROOT}/runs/train/taco_full_v1/weights/best.pt",
+        "detect"
+    )
+}
+
+for name, (path, task) in models.items():
+    print(f"\n{'=' * 45}")
+    print(name)
+    print("=" * 45)
+
+    model = YOLO(path)
+
+    for camera in ("camera1.jpg", "camera2.jpg"):
+        print(f"\n{camera}")
+
+        result = model.predict(
+            source=f"{ROOT}/{camera}",
+            imgsz=224 if task == "classify" else 640,
+            conf=0.25,
+            device="cpu",
+            verbose=False
+        )[0]
+
+        if task == "classify":
+            for idx in result.probs.top5[:3]:
+                confidence = float(result.probs.data[idx]) * 100
+                print(f"  {result.names[idx]}: {confidence:.2f}%")
+
+        else:
+            if len(result.boxes) == 0:
+                print("  No object detected")
+            else:
+                boxes = sorted(
+                    result.boxes,
+                    key=lambda b: float(b.conf[0]),
+                    reverse=True
+                )
+
+                for box in boxes[:5]:
+                    idx = int(box.cls[0])
+                    confidence = float(box.conf[0]) * 100
+                    print(f"  {result.names[idx]}: {confidence:.2f}%")
+
+print("\nAll four models tested successfully.")
+PY

@@ -1,0 +1,114 @@
+1..254 | ForEach-Object {
+    $ip = "10.196.58.$_"
+    if (ping.exe -n 1 -w 150 $ip | Select-String -Quiet "TTL=") {
+        Write-Output "$ip is responding"
+    }
+}
+
+
+
+ssh pi@10.196.58.86
+
+source .venv/bin/activate
+
+
+
+Create the camera preview program
+
+
+cat > preview_cameras.py <<'PY'
+import os
+import sys
+import time
+import subprocess
+from pathlib import Path
+from threading import Thread
+from http.server import ThreadingHTTPServer, SimpleHTTPRequestHandler
+
+project = Path.home() / "smartbin"
+preview = project / "camera_preview"
+preview.mkdir(exist_ok=True)
+
+(preview / "index.html").write_text("""
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="10">
+<title>SmartBin Camera Preview</title>
+<style>
+body {font-family:Arial; background:#172333; color:white;
+      text-align:center; padding:20px}
+.container {display:flex; flex-wrap:wrap; gap:20px;
+            justify-content:center}
+.camera {width:46%; min-width:300px}
+img {width:100%; border-radius:10px; background:#333}
+</style>
+</head>
+<body>
+<h1>SmartBin Camera Preview</h1>
+<p>Images refresh automatically. Adjust the cameras as needed.</p>
+<div class="container">
+<div class="camera">
+<h2>Camera 1</h2>
+<img src="camera1.jpg">
+</div>
+<div class="camera">
+<h2>Camera 2</h2>
+<img src="camera2.jpg">
+</div>
+</div>
+</body>
+</html>
+""")
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, directory=str(preview), **kwargs)
+
+    def end_headers(self):
+        self.send_header("Cache-Control", "no-store")
+        super().end_headers()
+
+def capture_loop():
+    env = os.environ.copy()
+    env["GST_PLUGIN_PATH"] = str(
+        Path.home() / "libcamera/build/src/gstreamer"
+    )
+
+    while True:
+        result = subprocess.run(
+            [sys.executable, str(project / "capture_two_cameras.py")],
+            cwd=preview,
+            env=env,
+            capture_output=True,
+            text=True
+        )
+
+        if result.returncode != 0:
+            print("Camera error:", result.stderr, flush=True)
+        else:
+            print("Camera images updated", flush=True)
+
+        time.sleep(1)
+
+Thread(target=capture_loop, daemon=True).start()
+
+server = ThreadingHTTPServer(("127.0.0.1", 8765), Handler)
+print("Camera preview server started on port 8765", flush=True)
+server.serve_forever()
+PY
+
+
+
+
+
+Then python preview_cameras.py
+
+
+Then ssh -N -L 8765:127.0.0.1:8765 pi@10.196.58.86
+
+
+
+
+pi@pi:~/smartbin$ ~/smartbin/bin/smartbin-interactive-v2
