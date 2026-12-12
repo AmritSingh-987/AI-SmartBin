@@ -536,11 +536,11 @@ The system aims to identify the object, determine its material when possible and
 |---|---|---|
 | Plastic packaging | Muovipakkaukset | Yellow |
 | Metal | Metalli | Blue |
-| Cardboard packaging | Kartonkipakkaukset | Purple |
+| Biowaste | Biojäte | Purple |
 | Glass packaging | Lasipakkaukset | Green |
 | Mixed waste | Sekajäte | Black |
 | Unsorted / Unrecognised | Tunnistamaton jäte | White |
-| Biowaste | Biojäte | Not specified |
+| Cardboard packaging | Kartonkipakkaukset | Not specified |
 
 The colours listed above represent the project team's prototype design choices, not an official universal Finnish waste-bin colour standard.
 
