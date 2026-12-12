@@ -1,0 +1,61 @@
+========== SMARTBIN MODEL COMPARISON ==========
+Test object: cup
+Test saved to: /home/pi/smartbin/results/model_comparisons/20261125_101930_cup
+camera1.jpg captured/modified: 2026-11-25 10:18:56.603115
+camera2.jpg captured/modified: 2026-11-25 10:18:59.722199
+
+==================================================
+MODEL: GWD_17class
+==================================================
+
+--- camera1.jpg ---
+electrical_cables: 24.52%
+small_appliances: 22.27%
+laptops: 16.31%
+
+--- camera2.jpg ---
+Beverage_Carton: 39.76%
+electrical_cables: 17.63%
+Beverage_Can: 9.50%
+
+==================================================
+MODEL: RealWaste_9class
+==================================================
+
+--- camera1.jpg ---
+Cardboard: 99.78%
+Paper: 0.12%
+Miscellaneous Trash: 0.07%
+
+--- camera2.jpg ---
+Cardboard: 99.29%
+Miscellaneous Trash: 0.30%
+Glass: 0.20%
+
+==================================================
+MODEL: MMoRWaD_5class
+==================================================
+
+--- camera1.jpg ---
+Paper_Cardboard: 81.08%
+Plastic: 18.05%
+Glass: 0.74%
+
+--- camera2.jpg ---
+Paper_Cardboard: 96.60%
+Plastic: 2.81%
+Composite: 0.27%
+
+==================================================
+MODEL: TACO_60class
+==================================================
+
+--- camera1.jpg ---
+Detections: 2
+Paper cup: 64.28%
+Drink can: 34.17%
+
+--- camera2.jpg ---
+No objects detected above 25% confidence.
+
+Comparison completed.
