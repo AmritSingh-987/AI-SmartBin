@@ -158,7 +158,7 @@ gst-device-monitor-1.0 Video/Source
 
 ---
 
-## AI Model Development and Evaluation
+## AI Model Development and Evaluation.
 
 Before completing our final AI SmartBin, **we trained and tested multiple YOLO models with different waste datasets**. Our goal was to identify waste accurately using the two IMX219 cameras on our Raspberry Pi 5. We learned that good results during dataset evaluation did not necessarily mean reliable recognition in our actual dual-camera prototype.
 
