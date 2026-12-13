@@ -1,11 +1,10 @@
 
+
 # AI-SmartBin
 
 ### AI SmartBin — MobileCLIP-S0 + Gemini API
 
 **Savonia University of Applied Sciences | IoT Project 1 | 2026**
-
-Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, Ubuntu, dual IMX219 cameras, MobileCLIP-S0, Gemini API and Python.
 
 ### Project Team
 
@@ -13,33 +12,43 @@ Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, 
   <tr>
     <td align="center">
       <a href="https://github.com/AmritSingh-987">
-      <img src="https://github.com/AmritSingh-987.png" width="60"><br>
-      <b>Amrit Singh</b>
-    </a>
+        <img src="https://github.com/AmritSingh-987.png" width="70" alt="Amrit Singh"><br>
+        <b>Amrit Singh</b>
+      </a>
     </td>
     <td align="center">
       <a href="https://github.com/MDAnwarHossen">
-        <img src="https://github.com/MDAnwarHossen.png" width="60"><br>
+        <img src="https://github.com/MDAnwarHossen.png" width="70" alt="Md Anwar Hossen"><br>
         <b>Md Anwar Hossen</b>
       </a>
     </td>
     <td align="center">
       <a href="https://github.com/mdparvez-alam">
-        <img src="https://github.com/mdparvez-alam.png" width="60"><br>
+        <img src="https://github.com/mdparvez-alam.png" width="70" alt="Md Parvez Alam"><br>
         <b>Md Parvez Alam</b>
       </a>
     </td>
     <td align="center">
-      <b>Talal Khan</b>
+      <a href="https://github.com/talalkhanlive-cmd">
+        <img src="https://github.com/talalkhanlive-cmd.png" width="70" alt="Talal Khan"><br>
+        <b>Talal Khan</b>
+      </a>
     </td>
     <td align="center">
-      <b>Chigozirim Oguedoihu</b>
+      <a href="https://github.com/Mario-Gozie">
+        <img src="https://github.com/Mario-Gozie.png" width="70" alt="Chigozirim Oguedoihu"><br>
+        <b>Chigozirim Oguedoihu</b>
+      </a>
     </td>
   </tr>
 </table>
 
+Intelligent waste recognition and sorting guidance system using Raspberry Pi 5, Ubuntu, dual IMX219 cameras, MobileCLIP-S0, Gemini API and Python.
+
+**Project status: Completed — December 2026**
 
 ---
+
 
 
 
